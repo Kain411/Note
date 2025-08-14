@@ -1,0 +1,74 @@
+.navBar_container {
+    width: 250px;
+    height: calc(100vh - 90px);
+    box-sizing: border-box;
+    border-right: 1px solid #ccc;
+}
+
+.navBar_create_note {
+    width: 150px;
+    height: 50px;
+    border: 1px solid #d9d9d9;
+    border-radius: 15px;
+    margin-left: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navBar_create_content {
+    font-size: 16px;
+    margin-left: 8px;
+}
+
+.navBar_type {
+    width: 220px;
+    height: 35px;
+    padding-left: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    font-size: 14px;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.navBar_type_details {
+    width: 190px;
+    height: 30px;
+    padding-left: 30px;
+    margin-left: 40px;
+    font-size: 15px;
+}
+
+.navBar_type_type {
+    width: 220px;
+    height: 35px;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.navBar_type_type .navBar_type {
+    margin-bottom: 0;
+}
+
+.icon_arrow {
+    object-fit: contain;
+    position: absolute;
+    left: 20px;
+    transition: transform 0.2s ease-in-out;
+}
+
+.rotate {
+    transform: rotate(90deg);
+}
+
+.active {
+    background-color: aqua;
+}
+
+.active_choose {
+    font-weight: 600;
+    color: rgb(30, 160, 160);
+}

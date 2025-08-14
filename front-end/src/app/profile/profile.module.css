@@ -1,0 +1,240 @@
+.profile_main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 50px 100px;
+}
+
+.profile_header {
+    width: 100%;
+    height: 70px;
+    font-size: 20px;
+    box-shadow: 0 5px 5px #d9d9d9;
+}
+
+.profile_goback {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    justify-content: center;
+}
+
+.profile_goback:hover {
+    background-color: #d9d9d9;
+}
+
+.profile_icon_gobak {
+    transform: rotate(180deg);
+}
+
+.profile_goback {
+    margin: 0 20px 0 50px;
+}
+
+/* form 1 */
+.profile_info {
+    width: 350px;
+    padding: 20px 60px;
+    text-align: center;
+    box-sizing: border-box;
+    border-radius: 20px;
+    min-width: 300px;
+    max-height: 300px;
+    border: 1px solid #d9d9d9;
+    background-color: #ffffff;
+}
+
+.profile_avatar {
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.profile_change_avatar, .profile_button_change_avatar {
+    display: block;
+    margin: 0 auto;
+}
+
+.profile_button_change_avatar {
+    font-size: 13px;
+    margin: 5px auto;
+    color: rgb(7, 155, 155);
+}
+
+.profile_change_dob {
+    width: 50px;
+    height: 30px;
+    padding-left: 10px;
+    margin: 0 10px;
+    border-radius: 10px;
+    border: 1px solid #d9d9d9;
+    max-height: 90px;
+    overflow-y: auto;
+    outline: none;
+}
+
+.profile_change_dob:first-of-type {
+    margin-left: 0;
+}
+
+.profile_change_dob:last-of-type {
+    width: 80px;
+}
+
+.profile_change_dob option {
+    height: 30px;
+    border: 1px solid #d9d9d9;
+}
+
+.profile_info_me {
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.profile_info_me:first-of-type {
+    margin-top: 15px;
+}
+
+.profile_info_icon {
+    margin-right: 10px;
+}
+
+.profile_info_icon_gender {
+    margin-left: 5px;
+}
+
+.unUpdate {
+    color: #bcbcbc;
+    font-style: italic;
+}
+
+/* log out  */
+.btn_logout {
+    width: 350px;
+    height: 35px;
+    border: 1px solid #d9d9d9;
+    border-radius: 20px;
+    margin: 0 auto;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+.btn_logout:hover {
+    color: #ffffff;
+    font-weight: bold;
+    border-color: #ffffff;
+    background-color: aqua;
+}
+
+/* form 2 */
+.profile_change_info {
+    width: 65%;
+    max-width: 800px;
+    min-width: 520px;
+    min-height: 300px;
+    padding: 20px;
+    border-radius: 20px;
+    border: 1px solid #d9d9d9;
+}
+
+.profile_change_avatar_form {
+    width: 100%;
+    height: 30px;
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.profile_change_avatar_input {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    padding-left: 20px;
+    border: 1px solid #d9d9d9;
+    box-sizing: border-box;
+    outline: none;
+}
+
+.profile_change_avatar_close {
+    width: 30px;
+    height: 30px;
+    justify-content: center;
+    position: absolute;
+    right: 0;
+}
+
+.profile_change_avatar_close:hover {
+    background-color: red;
+}
+
+.profile_change_name {
+}
+
+.profile_change_tool {
+    margin-top: 10px;
+}
+
+.profile_change_form {
+    flex: 1;
+    width: 100%;
+    height: 30px;
+    margin-top: 5px;
+    outline: none;
+    padding-left: 20px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border: 1px solid #d9d9d9;
+}
+
+.profile_change_gender_tool {
+    width: 120px;
+    height: 30px;
+    padding: 2px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    border: 1px solid #d9d9d9;
+}
+
+.profile_change_gender {
+    width: 60px;
+    justify-content: center;
+}
+
+.profile_choose_gender {
+    width: 56px;
+    height: 26px;
+    color: #ffffff;
+    border-radius: 20px;
+    background-color: #d9d9d9;
+}
+
+.profile_change_submit {
+    width: 100px;
+    height: 35px;
+    margin-top: 20px;
+    justify-content: center;
+    float: right;
+    border: none;
+    border-radius: 10px;
+    background-color: aqua;
+}
+
+.profile_change_submit:hover {
+    color: #ffffff;
+}
+
+@media screen and (max-width: 800px) {
+    .profile_main {
+        display: block;
+        padding: 0;
+        padding-top: 50px;
+    }
+
+    .profile_info, .profile_change_info {
+        margin: 0 auto;
+    }
+
+    .profile_change_info {
+        height: 360px;
+        margin-top: 30px;
+        margin-bottom: 100px;
+    }
+}

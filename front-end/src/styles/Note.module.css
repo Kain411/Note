@@ -1,0 +1,161 @@
+/* ----- Note Component ----- */
+
+.note_component_container {
+    width: 100%;
+    height: 50px;
+    text-align: left;
+    text-decoration: none;
+}
+
+.note_component_container:hover {
+    box-shadow: 2px 2px 2px 2px #d9d9d9;
+}
+
+.note_component_checkbox {
+    width: 15px;
+    height: 15px;
+}
+
+.note_component_main {
+    color: #908d8d;
+    display: inline-block;
+    width: 950px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: middle;
+}
+
+.note_component_title {
+    color: #000000;
+    margin: 0 10px;
+}
+
+.note_component_time {
+    color: #525252;
+    margin-right: 10px;
+}
+
+.note_compent_content {
+    margin-left: 10px;
+}
+
+.note_component_tool {
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+}
+
+.note_component_tool:hover {
+    background-color: #d9d9d9;
+}
+
+.note_component_container:hover .note_component_tool {
+    opacity: 1;
+}
+
+/* ----- Note ----- */
+
+.note_container {
+    padding-right: 40px;
+    padding-top: 10px;
+    padding-left: 40px;
+    box-sizing: border-box;
+}
+
+.note_header {
+    width: 100%;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.note_header_checkbox {
+    width: 18px;
+    height: 18px;
+    margin-right: 20px;
+}
+
+.note_header_delete {
+    height: 35px;
+    padding: 0 10px;
+    border-radius: 15px;
+    justify-content: center;
+}
+
+.note_header_delete:hover {
+    color: #ffffff;
+    background-color: #d9d9d9;
+    font-weight: bold;
+}
+
+.note_header_delete_content {
+    font-size: 15px;
+    margin-left: 10px;
+}
+
+/* ----- note send email ----- */
+.note_send_container {
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.note_send_main {
+    width: 350px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    padding-bottom: 40px;
+    background-color: #ffffff;
+    position: relative;
+}
+
+.note_send_input {
+    width: 220px;
+    height: 30px;
+    padding-left: 20px;
+    border-radius: 20px;
+    border: 1px solid #d9d9d9;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.note_send_tool {
+    width: 80px;
+    height: 30px;
+    border-radius: 20px;
+    justify-content: center;
+}
+
+.note_send_tool:first-child:hover {
+    color: #ffffff;
+    background-color: #d9d9d9;
+}
+
+.note_send_tool:last-child:hover {
+    color: #ffffff;
+    background-color: red;
+}
+
+.note_send_cancel {
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.note_send_cancel:hover {
+    background-color: #d9d9d9;
+}

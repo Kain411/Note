@@ -1,0 +1,177 @@
+.note_container {
+    margin-left: 40px;
+    margin-right: 40px;
+    overflow: hidden;
+}
+
+.note_header {
+    border-bottom: 1px solid #d9d9d9;
+}
+
+.note_goback {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    justify-content: center;
+}
+
+.note_goback:hover {
+    background-color: #d9d9d9;
+}
+
+.note_icon_goback {
+    transform: rotate(180deg);
+}
+
+.note_title {
+    margin: 0 20px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.note_time {
+    font-size: 15px;
+    font-style: italic;
+}
+
+.note_tool {
+    width: 35px;
+    height: 35px;
+    margin-right: 20px;
+}
+
+.note_tool:hover {
+    background-color: #d9d9d9;
+}
+
+.note_details {
+    flex: 1;
+    margin-right: 40px;
+    padding: 20px 0px;
+    line-height: 25px;
+    font-size: 16px;
+    border: 1px solid #d9d9d9;
+    padding: 20px 40px;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+
+.note_details_tool {
+    width: 230px;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 1px solid #d9d9d9;
+}
+
+.note_details_tool:last-child {
+    justify-content: center;
+    border: none;
+    height: 20px;
+    box-sizing: border-box;
+    background-color: aqua;
+}
+
+.note_details_tool:last-child:hover {
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.note_details_timer {
+    width: 120px;
+    display: block;
+    padding-left: 30px;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+/* ----- note send email ----- */
+.note_send_container {
+    background-color: rgba(0, 0, 0, 0.5);
+    width: 100vw;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.note_send_main {
+    width: 350px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    padding-bottom: 40px;
+    background-color: #ffffff;
+    position: relative;
+}
+
+.note_send_input {
+    width: 220px;
+    height: 30px;
+    padding-left: 20px;
+    border-radius: 20px;
+    border: 1px solid #d9d9d9;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+.note_send_tool {
+    width: 80px;
+    height: 30px;
+    border-radius: 20px;
+    justify-content: center;
+}
+
+.note_send_tool:first-child:hover {
+    color: #ffffff;
+    background-color: #d9d9d9;
+}
+
+.note_send_tool:last-child:hover {
+    color: #ffffff;
+    background-color: red;
+}
+
+.note_send_cancel {
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.note_send_cancel:hover {
+    background-color: #d9d9d9;
+}
+
+/* ----- share ----- */
+.note_user_info {
+    min-width: 200px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.note_user_share {
+    max-height: 70px;
+    margin-top: 20px;
+    padding: 20px;
+    background-color: aqua;
+    border-radius: 20px;
+}
+
+.note_user_avatar {
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.note_user_email {
+    margin-top: 10px;
+}
